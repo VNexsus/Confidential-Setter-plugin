@@ -1,0 +1,25 @@
+{
+    "name"       : "Confidential Setter",
+    "guid"       : "asc.{0195F913-1BBB-FC0A-1897-C9E71D798040}",
+    "baseUrl"    : "",
+    "variations" : [
+        {
+            "description"         : "Set/reset confidential marks to documents",
+            "url"                 : "index.html",
+            "icons"               : ["resources/img/icon.png", "resources/img/icon@2x.png"],
+			"isViewer"            : false,
+            "EditorsSupport"	  : [ "word", "cell", "slide" ],
+			"isDisplayedInViewer" : true,
+			"isSystem"			  : false,
+            "isVisual"            : false,
+            "isModal"             : false,
+            "isInsideMode"        : false,
+            "initDataType"        : "none",
+			"initOnSelectionChanged": true,
+            "initData"            : "",
+            "buttons"             : [],
+			
+			"events" : ["onDocumentContentReady"]
+        }
+    ]
+}
